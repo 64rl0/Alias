@@ -22,3 +22,5 @@ alias devdsk10='ssh devdsk10'
 # ssh into DevDsk14
 alias devdsk14='ssh devdsk14'
 
+
+alias claude='claude --aws-profile leo-gio-llm'
